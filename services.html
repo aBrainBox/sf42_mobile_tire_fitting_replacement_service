@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tire | Professional Services</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--secondary-color)" style="width:24px;height:24px;"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /> </svg> <span>Tire</span> </a>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:24px;height:24px;"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>
+            </button>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1 (Classic)</a></li>
+                        <li><a href="index-2.html">Home 2 (Premium)</a></li>
+                    </ul>
+                </li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+                <button class="rtl-toggle" aria-label="Toggle RTL">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
+                <a href="dashboard.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Dashboard</a>
+                <a href="custom-jewelry.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Book Service</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: Page Header -->
+    <section class="hero hero-dark text-center" style="background: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.7)), url('assets/images/hero-home-1.png'); background-size: cover; background-position: center; padding-top: 180px; padding-bottom: 110px;">
+        <div class="container">
+            <h1 class="mb-3" style="text-shadow: 0 4px 8px rgba(0,0,0,0.6);">Professional Services</h1>
+            <p style="color: #F8F9FA; max-width: 650px; margin: 0 auto; font-size: 1.3rem; font-weight: 500; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">Complete tire care brought to your location. Fast, reliable, and convenient.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Services Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2" style="gap: 2.5rem;">
+                <!-- Fitting Service -->
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.65), rgba(18,18,18,0.65)), url('assets/images/fitting-service.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 5rem 2.5rem; min-height: 480px; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 12px; overflow: hidden;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 2rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">New Tire Delivery & Fitting</h3>
+                    <p class="mb-4" style="color: #F8F9FA; max-width: 450px; font-weight: 500;">We stock thousands of tires from leading brands. Select your tires online, and we will deliver, mount, and balance them at your home or workplace.</p>
+                    <ul style="list-style: none; margin-bottom: 2.5rem; color: white; display: flex; flex-direction: column; align-items: center;">
+                        <li class="mb-2">✔️ Included Wheel Balancing</li>
+                        <li class="mb-2">✔️ Included New Valves</li>
+                        <li class="mb-2">✔️ Old Tire Disposal</li>
+                    </ul>
+                    <a href="custom-jewelry.html" class="btn btn-secondary btn-glow" style="width:max-content; padding-left: 3.5rem; padding-right: 3.5rem; border-radius: 50px;">Book Fitting</a>
+                </div>
+
+                <!-- Repair Service -->
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.65), rgba(18,18,18,0.65)), url('assets/images/repair-service.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 5rem 2.5rem; min-height: 480px; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 12px; overflow: hidden;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 2rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">Mobile Puncture Repair</h3>
+                    <p class="mb-4" style="color: #F8F9FA; max-width: 450px; font-weight: 500;">Got a flat? Before you buy a new tire, let our technicians assess the damage. We can repair punctures on-site safely.</p>
+                    <ul style="list-style: none; margin-bottom: 2.5rem; color: white; display: flex; flex-direction: column; align-items: center;">
+                        <li class="mb-2">✔️ Industry Standard Plug & Patch</li>
+                        <li class="mb-2">✔️ 60-Min Emergency Response</li>
+                        <li class="mb-2">✔️ Mobile On-Site Calibration</li>
+                    </ul>
+                    <a href="custom-jewelry.html" class="btn btn-secondary btn-glow" style="width:max-content; padding-left: 3.5rem; padding-right: 3.5rem; border-radius: 50px;">Book Repair</a>
+                </div>
+
+                <!-- Seasonal Swap -->
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.65), rgba(18,18,18,0.65)), url('assets/images/seasonal-service.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 5rem 2.5rem; min-height: 480px; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 12px; overflow: hidden;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 2rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">Seasonal Changeovers</h3>
+                    <p class="mb-4" style="color: #F8F9FA; max-width: 450px; font-weight: 500;">Switching between summer and winter tires has never been easier. We swap your mounted or unmounted tires right in your driveway.</p>
+                    <ul style="list-style: none; margin-bottom: 2.5rem; color: white; display: flex; flex-direction: column; align-items: center;">
+                        <li class="mb-2">✔️ On-Rim & Off-Rim Swaps</li>
+                        <li class="mb-2">✔️ Professional Re-Mounting</li>
+                        <li class="mb-2">✔️ Clean & Bag Old Tires</li>
+                    </ul>
+                    <a href="custom-jewelry.html" class="btn btn-secondary btn-glow" style="width:max-content; padding-left: 3.5rem; padding-right: 3.5rem; border-radius: 50px;">Book Swap</a>
+                </div>
+
+                <!-- Fleet Service -->
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.65), rgba(18,18,18,0.65)), url('assets/images/fleet-service.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 5rem 2.5rem; min-height: 480px; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 12px; overflow: hidden;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 2rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">Fleet Services</h3>
+                    <p class="mb-4" style="color: #F8F9FA; max-width: 450px; font-weight: 500;">Keep your business moving with our B2B fleet management. We service company cars, delivery vans, and logistics vehicles.</p>
+                    <ul style="list-style: none; margin-bottom: 2.5rem; color: white; display: flex; flex-direction: column; align-items: center;">
+                        <li class="mb-2">✔️ Scheduled Maintenance</li>
+                        <li class="mb-2">✔️ Volume Pricing Plans</li>
+                        <li class="mb-2">✔️ Priority Dispatch Status</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-secondary btn-glow" style="width:max-content; padding-left: 3.5rem; padding-right: 3.5rem; border-radius: 50px;">Contact Fleet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Roadside Highlight -->
+    <section class="section section-dark text-center" style="background: linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.85)), url('assets/images/hero-background-home-1.png'); background-size: cover; background-position: center; padding: 140px 0;">
+        <div class="container" style="max-width: 900px;">
+            <div class="badge badge-warning mb-3 btn-glow" style="display:inline-block;">24/7 EMERGENCY</div>
+            <h2 class="mb-3">Professional Roadside Rescue</h2>
+            <p class="mb-5" style="color: #F8F9FA; font-size: 1.25rem;">Blowouts happen at the worst times. Don't risk your safety trying to change a tire on the side of a busy road. Our emergency response vehicles are fitted with safety lighting and our technicians are trained to handle hazardous locations.</p>
+            <a href="tel:+1234567890" class="btn btn-primary btn-glow" style="padding-left: 3.5rem; padding-right: 3.5rem; padding-top: 1rem; padding-bottom: 1rem; border-radius: 50px;">Call Emergency Help</a>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Simple CTA -->
+    <section class="section text-center">
+        <div class="container">
+            <h2 class="mb-3">Ready for Service?</h2>
+            <p class="mb-4" style="color: var(--text-light);">Select your tires and schedule an appointment in under two minutes.</p>
+            <a href="custom-jewelry.html" class="btn btn-primary">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand mb-3" style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem;"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--secondary-color)" style="width:24px;height:24px;"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /> </svg> <span>Tire</span> </a>
+                    <p style="color: #ADB5BD; margin-bottom: 1.5rem; padding-right: 2rem;">Professional, on-demand mobile tire fitting and roadside assistance bringing the garage to you.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="X">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.294 19.497h2.039L6.482 3.239H4.293l13.314 17.411z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="mb-3">Quick Links</h4>
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="services.html" class="footer-link">Services</a>
+                </div>
+                <div>
+                    <h4 class="mb-3">Support</h4>
+                    <a href="contact.html" class="footer-link">Contact Us</a>
+                    <a href="custom-jewelry.html" class="footer-link">Book Now</a>
+                    <a href="blog.html" class="footer-link">Blog</a>
+                    <a href="dashboard.html" class="footer-link">My Account</a>
+                </div>
+                <div>
+                    <h4 class="mb-3">Contact</h4>
+                    <p class="footer-link">📞 +1 234 567 890</p>
+                    <p class="footer-link">✉️ info@Tire.net</p>
+                    <p class="footer-link">📍 123 Service Road, NY</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Tire Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

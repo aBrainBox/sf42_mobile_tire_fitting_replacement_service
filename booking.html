@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tire | Book Professional Fitting</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .filter-form {
+            background: var(--bg-color);
+            padding: var(--space-lg);
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            margin-top: -100px;
+            position: relative;
+            z-index: 10;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        [data-theme="dark"] .filter-form {
+            background: var(--bg-light);
+            border-color: rgba(255, 255, 255, 0.05);
+        }
+        .filter-tab {
+            cursor: pointer;
+            padding-bottom: 1rem;
+            margin-bottom: -1rem;
+            font-weight: 700;
+            transition: var(--transition);
+            border-bottom: 2px solid transparent;
+        }
+        .filter-tab.active {
+            border-bottom-color: var(--secondary-color);
+            color: var(--text-dark);
+        }
+        .filter-tab:not(.active) {
+            color: var(--text-light);
+        }
+        .tire-card {
+            background: var(--bg-color);
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .tire-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--secondary-color);
+        }
+        [data-theme="dark"] .tire-card {
+            background: var(--bg-light);
+            border-color: rgba(255, 255, 255, 0.05);
+        }
+        .tire-image-wrapper {
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            background: radial-gradient(circle, rgba(0,0,0,0.02) 0%, transparent 70%);
+        }
+        [data-theme="dark"] .tire-image-wrapper {
+            background: radial-gradient(circle, rgba(255,255,255,0.02) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--secondary-color)" style="width:24px;height:24px;"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /> </svg> <span>Tire</span> </a>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:24px;height:24px;"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>
+            </button>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1 (Classic)</a></li>
+                        <li><a href="index-2.html">Home 2 (Premium)</a></li>
+                    </ul>
+                </li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+                <button class="rtl-toggle" aria-label="Toggle RTL">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
+                <a href="dashboard.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Dashboard</a>
+                <a href="booking.html" class="btn btn-secondary btn-glow" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Book Service</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: Page Header -->
+    <section class="hero hero-dark text-center" style="background: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.7)), url('assets/images/hero-home-1.png'); background-size: cover; background-position: center; padding-top: 180px; padding-bottom: 140px;">
+        <div class="container">
+            <h1 class="mb-3" style="text-shadow: 0 4px 10px rgba(0,0,0,0.5);">Find Your Perfect Tires</h1>
+            <p style="color: #F8F9FA; max-width: 650px; margin: 0 auto; font-size: 1.3rem; font-weight: 500; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">Shop by vehicle or tire size. We carry top brands for all makes and models.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Filter Tool -->
+    <section class="section pt-0" style="padding-top: 0;">
+        <div class="container">
+            <div class="filter-form">
+                <div style="display: flex; gap: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                    <h3 id="tab-vehicle" class="filter-tab active" onclick="toggleTab('vehicle')">Shop by Vehicle</h3>
+                    <h3 id="tab-size" class="filter-tab" onclick="toggleTab('size')">Shop by Tire Size</h3>
+                </div>
+
+                <!-- Shop by Vehicle -->
+                <div id="form-vehicle" class="grid grid-4" style="align-items: end; gap: 1.5rem;">
+                    <div class="form-group mb-0">
+                        <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Year</label>
+                        <select class="form-control" style="padding: 0.8rem;">
+                            <option>2024</option>
+                            <option>2023</option>
+                            <option>2022</option>
+                            <option>2021</option>
+                            <option>2020</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-0">
+                        <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Make</label>
+                        <select class="form-control" style="padding: 0.8rem;">
+                            <option>Audi</option>
+                            <option>BMW</option>
+                            <option>Mercedes-Benz</option>
+                            <option>Porsche</option>
+                            <option>Tesla</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-0">
+                        <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Model</label>
+                        <select class="form-control" style="padding: 0.8rem;">
+                            <option>Select Model</option>
+                            <option>A4 Sedan</option>
+                            <option>Q5 SUV</option>
+                            <option>e-tron GT</option>
+                        </select>
+                    </div>
+                    <div>
+                        <button class="btn btn-primary btn-glow" style="width: 100%; padding: 0.95rem;">Search Tires</button>
+                    </div>
+                </div>
+
+                <!-- Shop by Tire Size -->
+                <div id="form-size" class="grid grid-4" style="align-items: end; gap: 1.5rem; display: none;">
+                    <div class="form-group mb-0">
+                        <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Width</label>
+                        <select class="form-control" style="padding: 0.8rem;">
+                            <option>245</option>
+                            <option>255</option>
+                            <option>265</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-0">
+                        <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Profile</label>
+                        <select class="form-control" style="padding: 0.8rem;">
+                            <option>35</option>
+                            <option>40</option>
+                            <option>45</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-0">
+                        <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Diameter</label>
+                        <select class="form-control" style="padding: 0.8rem;">
+                            <option>19"</option>
+                            <option>20"</option>
+                            <option>21"</option>
+                        </select>
+                    </div>
+                    <div>
+                        <button class="btn btn-primary btn-glow" style="width: 100%; padding: 0.95rem;">Search Tires</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Popular Choices -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-title">
+                <div class="badge badge-warning mb-2" style="display:inline-block;">ELITE SELECTION</div>
+                <h2 class="mb-2">Recommended Premium Tires</h2>
+                <p>Based on popular selections and seasonal driving conditions for high-performance vehicles.</p>
+            </div>
+            <div class="grid grid-3" style="gap: 2.5rem;">
+                <!-- Michelin -->
+                <div class="tire-card text-center">
+                    <div class="tire-image-wrapper">
+                        <img src="assets/images/michelin.png" alt="Michelin" class="img-fluid" style="max-height: 180px; object-fit: contain;">
+                    </div>
+                    <h3 class="mb-1" style="font-size: 1.4rem;">Michelin Pilot Sport 4S</h3>
+                    <p class="mb-3" style="color: var(--text-light); height: 50px;">Max Performance Summer - Elite handling and precision.</p>
+                    <div class="mb-4">
+                        <span style="font-size: 1.8rem; font-weight: 800; color: var(--secondary-color);">$245.99</span>
+                        <span style="font-size: 0.85rem; color: var(--text-light);">/ per tire</span>
+                    </div>
+                    <button class="btn btn-outline" style="width: 100%;">Customize Pair</button>
+                </div>
+
+                <!-- Continental -->
+                <div class="tire-card text-center" style="border-color: var(--secondary-color);">
+                    <div class="badge badge-warning" style="position: absolute; top: 1.5rem; right: 1.5rem;">MOST POPULAR</div>
+                    <div class="tire-image-wrapper">
+                        <img src="assets/images/continental.png" alt="Continental" class="img-fluid" style="max-height: 180px; object-fit: contain;">
+                    </div>
+                    <h3 class="mb-1" style="font-size: 1.4rem;">Continental ExtremeContact</h3>
+                    <p class="mb-3" style="color: var(--text-light); height: 50px;">UHP All-Season - Refined comfort and all-weather safety.</p>
+                    <div class="mb-4">
+                        <span style="font-size: 1.8rem; font-weight: 800; color: var(--secondary-color);">$189.50</span>
+                        <span style="font-size: 0.85rem; color: var(--text-light);">/ per tire</span>
+                    </div>
+                    <button class="btn btn-primary btn-glow" style="width: 100%;">Select This Tire</button>
+                </div>
+
+                <!-- Pirelli -->
+                <div class="tire-card text-center">
+                    <div class="tire-image-wrapper">
+                        <img src="assets/images/pirelli.png" alt="Pirelli" class="img-fluid" style="max-height: 180px; object-fit: contain;">
+                    </div>
+                    <h3 class="mb-1" style="font-size: 1.4rem;">Pirelli P Zero All Season</h3>
+                    <p class="mb-3" style="color: var(--text-light); height: 50px;">Performance All-Season - Iconic Italian engineering.</p>
+                    <div class="mb-4">
+                        <span style="font-size: 1.8rem; font-weight: 800; color: var(--secondary-color);">$210.00</span>
+                        <span style="font-size: 0.85rem; color: var(--text-light);">/ per tire</span>
+                    </div>
+                    <button class="btn btn-outline" style="width: 100%;">Customize Pair</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Experts CTA -->
+    <section class="section section-dark text-center" style="background: linear-gradient(rgba(18,18,18,0.9), rgba(18,18,18,0.9)), url('assets/images/certified-experts.png'); background-size: cover; background-position: center; padding: 120px 0;">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="mb-3">Not Sure What You Need?</h2>
+            <p class="mb-5" style="color: #ADB5BD; font-size: 1.25rem;">Our tire experts are standing by to help you choose the perfect set for your vehicle, driving style, and budget.</p>
+            <div style="display: flex; gap: 1.5rem; justify-content: center;">
+                <a href="tel:+1234567890" class="btn btn-primary btn-glow" style="padding: 1rem 2.5rem;">Call an Expert</a>
+                <a href="contact.html" class="btn btn-outline-light" style="padding: 1rem 2.5rem;">Message Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand mb-3" style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem;"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--secondary-color)" style="width:24px;height:24px;"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /> </svg> <span>Tire</span> </a>
+                    <p style="color: #ADB5BD; margin-bottom: 1.5rem; padding-right: 2rem;">Professional, on-demand mobile tire fitting and roadside assistance bringing the garage to you.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="X">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.294 19.497h2.039L6.482 3.239H4.293l13.314 17.411z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="mb-3">Quick Links</h4>
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="services.html" class="footer-link">Services</a>
+                </div>
+                <div>
+                    <h4 class="mb-3">Support</h4>
+                    <a href="contact.html" class="footer-link">Contact Us</a>
+                    <a href="booking.html" class="footer-link">Book Now</a>
+                    <a href="blog.html" class="footer-link">Blog</a>
+                    <a href="dashboard.html" class="footer-link">My Account</a>
+                </div>
+                <div>
+                    <h4 class="mb-3">Contact</h4>
+                    <p class="footer-link">📞 +1 234 567 890</p>
+                    <p class="footer-link">✉️ info@Tire.net</p>
+                    <p class="footer-link">📍 123 Service Road, NY</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Tire Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTab(type) {
+            const vehicleTab = document.getElementById('tab-vehicle');
+            const sizeTab = document.getElementById('tab-size');
+            const vehicleForm = document.getElementById('form-vehicle');
+            const sizeForm = document.getElementById('form-size');
+            
+            if (type === 'vehicle') {
+                vehicleTab.classList.add('active');
+                sizeTab.classList.remove('active');
+                vehicleForm.style.display = 'grid';
+                sizeForm.style.display = 'none';
+            } else {
+                sizeTab.classList.add('active');
+                vehicleTab.classList.remove('active');
+                vehicleForm.style.display = 'none';
+                sizeForm.style.display = 'grid';
+            }
+        }
+    </script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

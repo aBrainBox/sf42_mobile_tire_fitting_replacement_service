@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tire</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--secondary-color)" style="width:24px;height:24px;"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /> </svg> <span>Tire</span> </a>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:24px;height:24px;">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="index.html" class="active">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">Home 1 (Classic)</a></li>
+                        <li><a href="index-2.html">Home 2 (Premium)</a></li>
+                    </ul>
+                </li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    </svg>
+                </button>
+                <button class="rtl-toggle" aria-label="Toggle RTL">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
+                <a href="dashboard.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Dashboard</a>
+                <a href="booking.html" class="btn btn-secondary btn-glow" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Book Service</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: Premium Hero -->
+    <section class="hero hero-dark" style="background: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.7)), url('assets/images/hero-home-1.png'); background-size: cover; background-position: center; text-align: center; justify-content: center;">
+        <div class="container" style="max-width: 800px; z-index: 2; position: relative; margin: 0 auto;">
+            <div class="badge badge-warning mb-3 btn-glow" style="display:inline-block;">PREMIUM SERVICE</div>
+            <h1 class="mb-4">The VIP Tire Experience</h1>
+            <p class="mb-5" style="font-size: 1.25rem; color: #ADB5BD; max-width: 700px; margin: 0 auto;">We cater to luxury and performance vehicles with state-of-the-art touchless mounting and road force balancing directly at your location.</p>
+            <div class="flex justify-center" style="gap: 1.5rem;">
+                <a href="booking.html" class="btn btn-primary btn-glow">Schedule Priority Service</a>
+                <a href="tel:+1234567890" class="btn btn-outline-light">Call Concierge</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Premium Features -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.85)), url('assets/images/touchless-mounting.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 4rem 2rem; min-height: 380px; display: flex; flex-direction: column; justify-content: center;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 1.8rem;">Touchless Mounting</h3>
+                    <p style="color: #ADB5BD; font-size: 1.1rem;">Zero risk of wheel damage for your expensive alloys with our robotic rim-safe sensors.</p>
+                </div>
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.85)), url('assets/images/road-force.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 4rem 2rem; min-height: 380px; display: flex; flex-direction: column; justify-content: center;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 1.8rem;">Road Force Balancing</h3>
+                    <p style="color: #ADB5BD; font-size: 1.1rem;">Advanced digital diagnostic balancing for the smoothest ride possible on high-performance rubber.</p>
+                </div>
+                <div class="card text-center" style="background: linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.85)), url('assets/images/service-everywhere.png'); background-size: cover; background-position: center; border: 1px solid var(--border-color); color: var(--text-white); padding: 4rem 2rem; min-height: 380px; display: flex; flex-direction: column; justify-content: center;">
+                    <h3 class="mb-3" style="color: var(--secondary-color); font-size: 1.8rem;">White Glove Dispatch</h3>
+                    <p style="color: #ADB5BD; font-size: 1.1rem;">Guaranteed precise arrival times with local elite technicians and luxury treatment from door to door.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Service Map -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="grid grid-2 items-center">
+                <div>
+                    <h2 class="mb-3">We Cover the Entire Metro Area</h2>
+                    <p class="mb-4">From downtown high-rises to suburban estates, our vans are stationed strategically to reach you in record time. We guarantee a 60-minute response time for VIP emergency accounts.</p>
+                    <ul style="list-style: none;">
+                        <li class="mb-2">✅ Downtown & Business Districts</li>
+                        <li class="mb-2">✅ Northern Suburbs</li>
+                        <li class="mb-2">✅ Coastal Highways</li>
+                        <li class="mb-2">✅ Private Estates & Garages</li>
+                    </ul>
+                </div>
+                <div style="height: 400px; border-radius: var(--border-radius); overflow: hidden; box-shadow: var(--shadow-lg);">
+                    <img src="assets/images/fast-response.png" alt="Metro Area Coverage Map" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Client Stories (Testimonials) -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2 class="mb-3">Client Stories</h2>
+                <p>Don't just take our word for it. Hear from our most discerning clients.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card p-4 text-center" style="background-color: var(--bg-light); display: flex; flex-direction: column; align-items: center;">
+                    <div style="width: 70px; height: 70px; border-radius: 50%; overflow: hidden; margin-bottom: 1.5rem; border: 3px solid var(--secondary-color);">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Client" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h4 class="mb-1">Julian Thorne</h4>
+                    <p class="mb-3" style="font-size: 0.9rem; color: var(--secondary-color); font-weight: 600;">Porsche 911 Carrera Owner</p>
+                    <p style="font-style: italic; color: var(--text-light);">"The touchless mounting is a game-changer. I was terrified of anyone touching my factory rims, but the Tire team handled it with surgical precision right in my driveway."</p>
+                </div>
+                <div class="card p-4 text-center" style="background-color: var(--bg-light); display: flex; flex-direction: column; align-items: center;">
+                    <div style="width: 70px; height: 70px; border-radius: 50%; overflow: hidden; margin-bottom: 1.5rem; border: 3px solid var(--secondary-color);">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Client" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h4 class="mb-1">Elena Rodriguez</h4>
+                    <p class="mb-3" style="font-size: 0.9rem; color: var(--secondary-color); font-weight: 600;">Tesla Model S Client</p>
+                    <p style="font-style: italic; color: var(--text-light);">"I work from home and can't afford to waste time at a dealership. Tire arrived at exactly 10 AM, changed all four tires, and was gone before my next Zoom call."</p>
+                </div>
+                <div class="card p-4 text-center" style="background-color: var(--bg-light); display: flex; flex-direction: column; align-items: center;">
+                    <div style="width: 70px; height: 70px; border-radius: 50%; overflow: hidden; margin-bottom: 1.5rem; border: 3px solid var(--secondary-color);">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Client" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h4 class="mb-1">Dr. Samuel Lee</h4>
+                    <p class="mb-3" style="font-size: 0.9rem; color: var(--secondary-color); font-weight: 600;">Range Rover Autobiography</p>
+                    <p style="font-style: italic; color: var(--text-light);">"Absolute professional service. The Road Force balancing made a noticeable difference in highway smoothness. Highest recommendation for anyone with high-end wheels."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SECTION 6: Premium Brands -->
+    <section class="section">
+        <div class="container text-center">
+            <div class="section-title">
+                <h2>Certified Partnerships</h2>
+                <p>We supply and fit only the absolute best for your performance or luxury vehicle.</p>
+            </div>
+            <div class="flex justify-center" style="flex-wrap: wrap; gap: 3rem; opacity: 0.6;">
+                <h2 style="font-family: serif; font-size: 2rem;">MICHELIN</h2>
+                <h2 style="font-family: sans-serif; font-size: 2rem; font-weight: 800; font-style: italic;">PIRELLI</h2>
+                <h2 style="font-family: sans-serif; font-size: 2rem; letter-spacing: 2px;">CONTINENTAL</h2>
+                <h2 style="font-family: sans-serif; font-size: 2rem; font-weight: 900;">GOODYEAR</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: CTA Bottom -->
+    <section class="section section-dark text-center" style="background: linear-gradient(rgba(18,18,18,0.9), rgba(18,18,18,0.9)), url('https://images.unsplash.com/photo-1549468057-5cb314bd0f25?auto=format&fit=crop&q=80&w=1200'); background-size: cover; background-position: center;">
+        <div class="container">
+            <h2 class="mb-3">Upgrade Your Maintenance Routine</h2>
+            <p class="mb-4" style="color: #ADB5BD; max-width: 600px; margin-left: auto; margin-right: auto;">Join thousands of smart drivers who save time and protect their vehicles with our premium mobile service.</p>
+            <a href="signup.html" class="btn btn-secondary btn-glow">Create an Account</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand mb-3" style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.75rem;"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="var(--secondary-color)" style="width:24px;height:24px;"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /> </svg> <span>Tire</span> </a>
+                    <p style="color: #ADB5BD; margin-bottom: 1.5rem; padding-right: 2rem;">Professional, on-demand mobile tire fitting and roadside assistance bringing the garage to you.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="X">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.294 19.497h2.039L6.482 3.239H4.293l13.314 17.411z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="mb-3">Quick Links</h4>
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="services.html" class="footer-link">Services</a>
+                </div>
+                <div>
+                    <h4 class="mb-3">Support</h4>
+                    <a href="contact.html" class="footer-link">Contact Us</a>
+                    <a href="booking.html" class="footer-link">Book Now</a>
+                    <a href="blog.html" class="footer-link">Blog</a>
+                    <a href="dashboard.html" class="footer-link">My Account</a>
+                </div>
+                <div>
+                    <h4 class="mb-3">Contact</h4>
+                    <p class="footer-link">📞 +1 234 567 890</p>
+                    <p class="footer-link">✉️ info@Tire.net</p>
+                    <p class="footer-link">📍 123 Service Road, NY</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Tire Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
