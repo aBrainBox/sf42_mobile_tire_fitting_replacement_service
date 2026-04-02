@@ -97,6 +97,21 @@
             background: radial-gradient(circle, rgba(245, 179, 1, 0.1) 0%, transparent 70%);
             border-radius: 50%;
         }
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        @media (max-width: 1024px) {
+            .newsletter-form {
+                flex-direction: column;
+            }
+            .newsletter-form button {
+                width: 100%;
+            }
+        }
     </style>
 </head>
 <body>
@@ -141,7 +156,7 @@
     <!-- SECTION 1: Page Header -->
     <section class="blog-hero">
         <div class="container">
-            <h1 class="mb-3" style="font-size: 3.5rem; font-weight: 800; text-shadow: 0 4px 10px rgba(0,0,0,0.5);">Tire & Auto Safety Blog</h1>
+            <h1 class="mb-3" style="font-size: 3.5rem; font-weight: 800; text-shadow: 0 4px 10px rgba(0,0,0,0.5); color: #fff;">Tire & Auto Safety Blog</h1>
             <p style="color: #F8F9FA; max-width: 650px; margin: 0 auto; font-size: 1.3rem; font-weight: 500; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">Expert advice, maintenance tips, and the latest news in mobile automotive care.</p>
         </div>
     </section>
@@ -226,9 +241,9 @@
                 </div>
                 <h2 class="mb-3" style="font-size: 2.5rem; font-weight: 800;">Elite Maintenance Reports</h2>
                 <p class="mb-5" style="color: var(--text-light); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Subscribe to receive seasonal tire data, exclusive fleet discounts, and priority safety alerts.</p>
-                <div style="display:flex; gap:1rem; justify-content:center; max-width: 500px; margin: 0 auto;">
-                    <input type="email" class="form-control" placeholder="Professional Email Address" style="padding: 1.1rem;">
-                    <button class="btn btn-primary btn-glow" style="padding: 0 2rem; white-space: nowrap;">Join List</button>
+                <div class="newsletter-form">
+                    <input type="email" class="form-control" placeholder="Professional Email Address" style="padding: 1.1rem; width: 100%;">
+                    <button class="btn btn-primary btn-glow" style="padding: 1.1rem 2rem; white-space: nowrap;">Join List</button>
                 </div>
             </div>
         </div>
