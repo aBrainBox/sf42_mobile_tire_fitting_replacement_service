@@ -204,6 +204,12 @@ h1 { font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -1px; }
 h2 { font-size: clamp(2rem, 4vw, 2.5rem); letter-spacing: -0.5px; }
 h3 { font-size: 1.5rem; }
 
+.page-wrapper {
+  overflow-x: hidden;
+  position: relative;
+  width: 100%;
+}
+
 .section-title {
   text-align: center;
   margin-bottom: var(--space-lg);
@@ -624,6 +630,31 @@ h3 { font-size: 1.5rem; }
   color: var(--secondary-color);
 }
 
+/* Contact Page Content Column */
+.contact-content-column {
+    padding-inline-end: 3rem;
+    text-align: start;
+}
+
+/* Brands Showcase */
+.brands-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem 5rem;
+  opacity: 0.5;
+  transition: var(--transition);
+}
+
+.brands-showcase h2, .brands-showcase h3 {
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* (Moved to media queries below) */
+
+
 /* Footer */
 footer {
   background-color: var(--primary-color);
@@ -677,6 +708,23 @@ footer {
   color: var(--text-dark);
   font-family: inherit;
   transition: var(--transition);
+  appearance: none; /* Custom arrow support */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23F5B301' stroke-width='3'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19.5 8.25l-7.5 7.5-7.5-7.5' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1.2rem;
+  cursor: pointer;
+}
+
+select.form-control:not([multiple]) {
+    padding-right: 3rem !important;
+}
+
+[dir="rtl"] .form-control {
+    background-position: left 1rem center;
+    padding-left: 3rem !important;
+    padding-right: 1rem;
+    text-align: right;
 }
 
 .form-control:focus {
@@ -871,20 +919,20 @@ footer {
   
   .mobile-toggle {
     display: block;
-    margin-left: auto;
+    margin-inline-start: auto;
     z-index: 1001;
   }
   
   .theme-toggle {
     position: absolute;
-    right: 6.5rem;
+    inset-inline-end: 6.5rem;
     top: 1.25rem;
     z-index: 1001;
   }
   
   .rtl-toggle {
     position: absolute;
-    right: 4rem;
+    inset-inline-end: 4rem;
     top: 1.25rem;
     z-index: 1001;
   }
@@ -914,25 +962,90 @@ footer {
     margin-top: 0.5rem;
   }
 
+  .navbar.open .dropdown > a {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.6rem;
+    width: fit-content;
+    padding: 0.75rem 0;
+    font-weight: 600;
+  }
+
+  /* Reset the global underline effect for mobile dropdown parents */
+  .navbar.open .dropdown > a::after {
+    display: none !important;
+  }
+
+  /* New mobile expansion chevron - using ::before to avoid underline conflicts */
+  .navbar.open .dropdown > a::before {
+    content: '\25BE';
+    order: 2; /* Move it to the right-hand side of the text */
+    display: inline-block;
+    transition: transform 0.3s ease;
+    font-size: 1.2rem;
+    color: var(--text-light);
+  }
+
+  .navbar.open .dropdown.active > a::before {
+    transform: rotate(180deg);
+    color: var(--secondary-color);
+  }
+
+  .navbar.open .dropdown.active > a {
+    color: var(--secondary-color);
+  }
+
   .navbar.open .dropdown-menu {
+    display: none;
     position: static;
     opacity: 1;
     visibility: visible;
     transform: none;
     box-shadow: none;
     border: none;
+    border-left: 2px solid var(--secondary-color);
     background: transparent;
-    padding: 0.5rem 0 0 1rem;
-    margin: 0;
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    margin: 0.25rem 0 0.75rem 0.5rem;
     min-width: 100%;
   }
-  
+
+  [dir="rtl"] .navbar.open .dropdown-menu {
+    border-left: none;
+    border-right: 2px solid var(--secondary-color);
+    padding-left: 0;
+    padding-right: 1.5rem;
+    margin-left: 0;
+    margin-right: 0.5rem;
+  }
+
+  .navbar.open .dropdown.active .dropdown-menu {
+    display: block;
+  }
+
+  .navbar.open .nav-links {
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+
   .navbar.open .dropdown {
     width: 100%;
   }
 
   .order-mobile-1 { order: 1 !important; }
   .order-mobile-2 { order: 2 !important; }
+
+  .brands-showcase {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .contact-content-column {
+    padding-inline-end: 0;
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
 }
 
 @media (max-width: 768px) {

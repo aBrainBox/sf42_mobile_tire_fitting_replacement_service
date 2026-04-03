@@ -13,6 +13,21 @@ document.addEventListener('DOMContentLoaded', () => {
         icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />';
       }
     });
+
+    // Mobile Dropdown Support
+    const dropdowns = document.querySelectorAll('.dropdown > a');
+    dropdowns.forEach(dropdown => {
+        dropdown.addEventListener('click', (e) => {
+            if (window.innerWidth <= 1024) {
+                const parent = dropdown.parentElement;
+                if (!parent.classList.contains('active')) {
+                    e.preventDefault();
+                    dropdowns.forEach(d => d.parentElement.classList.remove('active'));
+                    parent.classList.add('active');
+                }
+            }
+        });
+    });
   }
 
   // Theme Toggle

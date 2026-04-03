@@ -69,6 +69,21 @@
         [data-theme="dark"] .tire-image-wrapper {
             background: radial-gradient(circle, rgba(255,255,255,0.02) 0%, transparent 70%);
         }
+        @media (max-width: 768px) {
+            .filter-form {
+                margin-top: -40px;
+                padding: 1.5rem;
+            }
+            .filter-tabs {
+                gap: 1rem !important;
+                margin-bottom: 2rem !important;
+                justify-content: space-between;
+            }
+            .filter-tab {
+                font-size: 1rem !important;
+                padding-bottom: 0.5rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -110,7 +125,8 @@
         </div>
     </header>
 
-    <!-- SECTION 1: Page Header -->
+    <main class="page-wrapper">
+        <!-- SECTION 1: Page Header -->
     <section class="hero hero-dark text-center" style="background: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.7)), url('assets/images/hero-home-1.png'); background-size: cover; background-position: center; padding-top: 180px; padding-bottom: 140px;">
         <div class="container">
             <h1 class="mb-3" style="text-shadow: 0 4px 10px rgba(0,0,0,0.5);">Find Your Perfect Tires</h1>
@@ -122,7 +138,7 @@
     <section class="section pt-0" style="padding-top: 0;">
         <div class="container">
             <div class="filter-form">
-                <div style="display: flex; gap: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                <div class="filter-tabs" style="display: flex; gap: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
                     <h3 id="tab-vehicle" class="filter-tab active" onclick="toggleTab('vehicle')">Shop by Vehicle</h3>
                     <h3 id="tab-size" class="filter-tab" onclick="toggleTab('size')">Shop by Tire Size</h3>
                 </div>
@@ -263,6 +279,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer>
