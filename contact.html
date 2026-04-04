@@ -97,17 +97,6 @@
                     <div style="background: var(--bg-color); padding: 1.5rem; border-radius: var(--border-radius); margin-bottom: 2rem;">
                         <p style="font-weight: 700; margin: 0;">Average Response Time: <span style="color: var(--secondary-color);">18 Minutes</span></p>
                     </div>
-                    <div class="social-links" style="justify-content: center;">
-                        <a href="#" class="social-icon" aria-label="Facebook">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
-                        </a>
-                        <a href="#" class="social-icon" aria-label="Instagram">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                        </a>
-                        <a href="#" class="social-icon" aria-label="X">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.294 19.497h2.039L6.482 3.239H4.293l13.314 17.411z"/></svg>
-                        </a>
-                    </div>
                 </div>
                 <div class="card p-5" style="box-shadow: var(--shadow-lg);">
                     <form>
@@ -127,12 +116,7 @@
                         </div>
                         <div class="form-group" style="margin-bottom: 1.5rem;">
                             <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Subject</label>
-                            <select class="form-control" style="padding: 0.8rem;">
-                                <option>General Inquiry</option>
-                                <option>Tire Sizing Help</option>
-                                <option>Fleet Services</option>
-                                <option>Complaint / Issue</option>
-                            </select>
+                            <input type="text" class="form-control" placeholder="General Inquiry" style="padding: 0.8rem;">
                         </div>
                         <div class="form-group" style="margin-bottom: 2rem;">
                             <label class="form-label" style="font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">Message</label>
@@ -211,6 +195,11 @@
             </div>
         </div>
     </footer>
+    <button id="scroll-top" aria-label="Scroll to Top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+        </svg>
+    </button>
     <script src="assets/js/script.js"></script>
 </body>
 </html>
