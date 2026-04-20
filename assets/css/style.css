@@ -55,6 +55,18 @@
   --border-color: #2b2b2b;
 }
 
+[data-theme="dark"] .btn-primary {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+[data-theme="dark"] .btn-primary:hover {
+  background-color: var(--secondary-hover);
+  color: var(--primary-color);
+}
+
+
+
 * {
   margin: 0;
   padding: 0;
@@ -1172,6 +1184,46 @@ select.form-control:not([multiple]) {
 
 [data-theme="dark"] #scroll-top {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Newsletter Fixes */
+.newsletter-box {
+  background-color: var(--bg-light);
+  padding: 5rem 3rem;
+  border-radius: 24px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .newsletter-box {
+    padding: 3rem 1.5rem;
+  }
+  
+  .newsletter-box h2 {
+    font-size: 1.75rem !important;
+    text-align: center;
+  }
+  
+  .newsletter-box p {
+    text-align: center;
+    font-size: 1rem !important;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form .form-control,
+  .newsletter-form .btn {
+    width: 100%;
+    text-align: center;
+  }
 }
 
 @media (max-width: 768px) {

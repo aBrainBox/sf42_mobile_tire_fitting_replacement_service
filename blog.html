@@ -8,10 +8,13 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
         .blog-hero {
-            background: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.7)), url('assets/images/hero-home-1.png');
+            background: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.7)), url('assets/images/blog-hero-new.png');
             background-size: cover;
             background-position: center;
-            padding: 180px 0 120px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             text-align: center;
         }
         .featured-card {
@@ -154,6 +157,7 @@
                 <li><a href="blog.html" class="active">Blog</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
             </ul>
 
             <div class="nav-actions">
@@ -168,7 +172,6 @@
                     </svg>
                 </button>
                 <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
-                <a href="dashboard.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Dashboard</a>
                 <a href="booking.html" class="btn btn-secondary btn-glow" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Book Service</a>
             </div>
         </div>
@@ -209,7 +212,7 @@
                 <!-- Card 1 -->
                 <div class="blog-card">
                     <div style="overflow:hidden;">
-                        <img src="assets/images/seasonal-service.png" alt="Winter Tires" class="blog-image">
+                        <img src="assets/images/blog-seasonal-cmp-new.png" alt="Winter Tires" class="blog-image">
                     </div>
                     <div class="blog-body">
                         <span style="font-size: 0.75rem; font-weight: 800; color: var(--secondary-color); text-transform: uppercase; letter-spacing: 1px;">Seasonal Care</span>
@@ -224,7 +227,7 @@
                 <!-- Card 2 -->
                 <div class="blog-card">
                     <div style="overflow:hidden;">
-                        <img src="assets/images/road-force-balancing.png" alt="Luxury Car" class="blog-image">
+                        <img src="assets/images/blog-road-force-new.png" alt="Luxury Car" class="blog-image">
                     </div>
                     <div class="blog-body">
                         <span style="font-size: 0.75rem; font-weight: 800; color: var(--secondary-color); text-transform: uppercase; letter-spacing: 1px;">Performance</span>
@@ -239,7 +242,7 @@
                 <!-- Card 3 -->
                 <div class="blog-card">
                     <div style="overflow:hidden;">
-                        <img src="assets/images/fast-response.png" alt="Highway driving" class="blog-image">
+                        <img src="assets/images/blog-safety-recovery-new.png" alt="Highway driving" class="blog-image">
                     </div>
                     <div class="blog-body">
                         <span style="font-size: 0.75rem; font-weight: 800; color: var(--secondary-color); text-transform: uppercase; letter-spacing: 1px;">Safety Tips</span>
@@ -261,11 +264,11 @@
                 <div style="width: 70px; height: 70px; border-radius: 50%; background: var(--secondary-color); display: flex; align-items: center; justify-content: center; color: var(--primary-color); margin: 0 auto 2rem; box-shadow: 0 0 20px rgba(245, 179, 1, 0.3);">
                     <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="width:30px;"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
                 </div>
-                <h2 class="mb-3" style="font-size: 2.5rem; font-weight: 800;">Elite Maintenance Reports</h2>
-                <p class="mb-5" style="color: var(--text-light); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Subscribe to receive seasonal tire data, exclusive fleet discounts, and priority safety alerts.</p>
+                <h2 class="mb-3" style="font-weight: 800;">Elite Maintenance Reports</h2>
+                <p class="mb-5" style="color: var(--text-light); margin: 0 auto;">Subscribe to receive seasonal tire data, exclusive fleet discounts, and priority safety alerts.</p>
                 <div class="newsletter-form">
-                    <input type="email" class="form-control" placeholder="Professional Email Address" style="padding: 1.1rem; width: 100%;">
-                    <button class="btn btn-primary btn-glow" style="padding: 1.1rem 2rem; white-space: nowrap;">Join List</button>
+                    <input type="email" class="form-control" placeholder="Professional Email Address" style="padding: 1.1rem; border-radius: 12px;">
+                    <button class="btn btn-primary btn-glow" style="padding: 1.1rem 2.5rem; border-radius: 12px; white-space: nowrap;">Join List</button>
                 </div>
             </div>
         </div>
