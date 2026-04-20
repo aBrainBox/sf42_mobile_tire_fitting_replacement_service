@@ -36,7 +36,7 @@
             width: 280px;
             background-color: var(--bg-color);
             border-right: 1px solid var(--border-color);
-            padding: 2rem 1.5rem;
+            padding: 0 1.5rem 2rem;
             position: fixed;
             top: 80px;
             bottom: 0;
@@ -69,7 +69,7 @@
         .dashboard-main {
             flex: 1;
             margin-left: 280px;
-            padding: 1.5rem var(--space-lg) var(--space-lg);
+            padding: 0 var(--space-lg) var(--space-lg);
             background-color: var(--bg-light);
         }
         [data-theme="dark"] .dashboard-main {
@@ -124,7 +124,7 @@
             .sidebar { transform: translateX(-100%); }
             .dashboard-main { 
                 margin-left: 0; 
-                padding: var(--space-md); 
+                padding: 0 var(--space-md) var(--space-md); 
                 text-align: center; 
             }
             .dashboard-main header { text-align: center; }
@@ -144,20 +144,26 @@
                 gap: 1rem;
             }
             .grid-2, .grid-3 { grid-template-columns: 1fr !important; }
-            .grid { justify-items: center; }
             #track-map-container { width: 100% !important; }
             .dashboard-navbar-actions { 
-                gap: 0.5rem !important; 
+                gap: 0.75rem !important;
+                align-items: center !important;
             }
             .dashboard-navbar {
-                padding-inline: 0.4rem;
+                padding-inline: 0.75rem;
             }
-            .dashboard-navbar-actions > .theme-toggle { order: 2; }
-            .dashboard-navbar-actions > .rtl-toggle { order: 3; }
-            .dashboard-navbar-actions > div:last-child { order: 1; }
-            .dashboard-navbar-actions > div:last-child { 
+            .dashboard-navbar-actions > .theme-toggle { order: 1; flex-shrink: 0; }
+            .dashboard-navbar-actions > .rtl-toggle { order: 2; flex-shrink: 0; }
+            .dashboard-navbar-actions > .nav-profile-info { 
+                order: 3;
                 padding-inline-start: 0.5rem !important;
                 border-inline-start: none !important;
+                gap: 0.5rem !important;
+                align-items: center !important;
+            }
+            /* Hide name/VIP text on mobile — show avatar only */
+            .nav-profile-info > div:first-child {
+                display: none;
             }
             .tip-item {
                 flex-direction: column !important;
@@ -198,16 +204,8 @@
                 padding: 1rem 0.75rem !important;
                 font-size: 0.85rem !important;
             }
-            .nav-profile-info { display: none !important; }
-            .mobile-profile-info {
-                display: flex !important;
-                justify-content: flex-end;
-                align-items: center;
-                gap: 1rem;
-                margin-bottom: 2rem;
-                padding-bottom: 1rem;
-                border-bottom: 1px solid var(--border-color);
-            }
+            .nav-profile-info { display: flex !important; }
+            .mobile-profile-info { display: none !important; }
             #track-map-container { height: 350px !important; }
         }
         .mobile-profile-info { display: none; }
@@ -225,6 +223,13 @@
             box-shadow: 0 0 0 10px rgba(245, 179, 1, 0.2);
             animation: mapPulse 1.5s infinite;
         }
+
+        /* Remove any top spacing for section headers */
+        .dashboard-section > header,
+        .dashboard-section > header > h1 {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
     </style>
 </head>
 <body>
@@ -241,11 +246,7 @@
             <button class="theme-toggle" aria-label="Toggle Dark Mode" style="flex-shrink: 0;">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" /></svg>
             </button>
-            <button class="rtl-toggle" aria-label="Toggle RTL">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width:20px;height:20px;">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
-                </svg>
-            </button>
+            <button class="rtl-toggle" aria-label="Toggle RTL">RTL</button>
             
             <div class="nav-profile-info" style="display: flex; align-items: center; gap: 1rem; padding-inline-start: 1.5rem; border-inline-start: 1px solid var(--border-color); flex-shrink: 0;">
                 <div style="text-align: right; line-height: 1.2;">
@@ -579,4 +580,5 @@
     <script src="assets/js/script.js"></script>
 </body>
 </html>
+
 
